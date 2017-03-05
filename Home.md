@@ -1,1 +1,1 @@
-### Welcome to the Icon Based Communicator wiki!
+# Welcome to the Icon Based Communicator wiki!
