@@ -74,3 +74,7 @@ There...easy....
 
 ## Emerson Notes
 //Add image binding documentation (how I got it to work)
+//Spent some time atempting to have keyboard showing animated gifs - even more difficult than adding images
+            -Images use BitmapImage however there is not datatype for Gif. You would need to make use of the             
+             GifBitmapEncoder/Decoder class. This would be very time consuming. If David would like this looked into
+             I can do that however it would take some time.
