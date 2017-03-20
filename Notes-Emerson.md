@@ -9,7 +9,8 @@
 ## Binding icons/images to keyboard grid:  
 * Add key to KeySymbols.xaml  
                 ->Example  
-         <BitmapImage x:Key="MusicIcon" UriSource="/Resources/Icons/SVG Source Files/music.png" />  
+
+         <BitmapImage x:Key="HappyIcon" UriSource="/Resources/Icons/SVG Source Files/happy.png"/>  
 * In keyboard of choice (Alpha.xaml for top layer)  
                 ->Example in KEYBOARD KEYS section  
 
