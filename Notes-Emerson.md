@@ -7,6 +7,9 @@
                 -> Change [Build Action] to [Content]  
                 -> Change [Copy to Output Directory] to [Copy Always] 
 ## Binding icons/images to keyboard grid:  
+* Add key to KeySymbols.xaml
+                ->Example
+         <BitmapImage x:Key="MusicIcon" UriSource="/Resources/Icons/SVG Source Files/music.png" />
 * In keyboard of choice (Alpha.xaml for top layer)  
                 ->Example in KEYBOARD KEYS section  
 
