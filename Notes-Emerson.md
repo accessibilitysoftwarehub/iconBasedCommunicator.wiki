@@ -103,7 +103,7 @@ There...easy....
 
             public bool HasImage { get { return IconImage != null; } }
 
-*Modify the theme so the key template includes an image bound to a new image path property on the key class. (Android_Dark.xaml)
+* Modify the theme so the key template includes an image bound to a new image path property on the key class. (Android_Dark.xaml)
 
             <!-- This is the template for an individual Key. The actual components are down at the bottom, you'll see   Text and Path already.
             we need to add an Image -->           
