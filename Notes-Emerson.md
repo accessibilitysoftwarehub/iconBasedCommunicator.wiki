@@ -142,3 +142,7 @@ There...easy....
             -Images use BitmapImage however there is not datatype for Gif. You would need to make use of the             
              GifBitmapEncoder/Decoder class. This would be very time consuming. If David would like this looked into
              I can do that however it would take some time.
+
+//Have found a good cource of icons
+            -Flaticon.com
+            -Created account
