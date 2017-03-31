@@ -34,15 +34,17 @@
 ````<controls:KeyboardView x:Class="OptiKey.UI.Views.Keyboards.Common.KeyboardTemplate" ````
        -> alter .KeyboardTemplate to   whatever you named your new xaml file  
 * Save then exit blend  
-* In Visual Studio open /UI/Controls/KeyboardHost  
+* In Visual Studio open /UI/Controls/KeyboardHost  ---UnClear, Why?---  
 * In Enums/FunctionKeys.cs add "[keyboardname]Keyboard" to list  
+* In Enums/Keyboards.cs add "[keyboardname]Keyboard" to list  
 * In Models/KeyValues add: 
 
 ````public static readonly KeyValue [keyboardname]KeybaordKey = new KeyValue(FunctionKeys.[keyboardname]Keyboard);````
   
-* In UI/ViewModels/Keyboards add new class "[keyboardname].cs"  
-* Replicate the other keyboard files in this folder  
-* Adjust [keyboardname].xaml and [keyboardname].xaml.cs classes to be like the others in their 
+* In UI/ViewModels/Keyboards/Common add new class "[keyboardname].cs"  
+* Replicate the other keyboard files in this folder making sure the correct import is used, Keyboard is inherited and the class is public  
+* Adjust [keyboardname].xaml so the x:Class="OptiKey.UI.Views.Keyboards.Common.TestKeyboard" path is correct "At top of file"
+* Adjust [keyboardname].xaml.cs so that the import is correct, the class is public and it inherits KeyboardView correctly.
 * In UI/Controls/KeyboardHost.cs add:
 
           else if(Keyboard is ViewModelKeyboards.[keyboardname])  
