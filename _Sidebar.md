@@ -1,3 +1,3 @@
 [Wiki Help](https://guides.github.com/features/wikis/)  
-[Trello board](https://trello.com/b/lDMZvAB7/assistive-technologies-iconic-keyboard)
+[Trello board](https://trello.com/b/lDMZvAB7/assistive-technologies-iconic-keyboard)  
 [Flaticon](http://www.flaticon.com/)
