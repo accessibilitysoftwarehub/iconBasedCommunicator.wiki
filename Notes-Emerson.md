@@ -148,3 +148,5 @@ There...easy....
 //Have found a good cource of icons
             -Flaticon.com
             -Created account
+
+//Need to create initial keyboard for icons to populate and revert english alpha keyboard back to normal (will need to add icon folder structure
