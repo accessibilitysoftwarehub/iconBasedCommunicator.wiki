@@ -24,7 +24,7 @@
 
 ## Creating new keyboard:  
 * Open Blend  
-* Open KeyboardTemplate.xaml  
+* Open IconKeyboardTemplate.xaml  
 * Copy all content  
 * Right click the folder that will contain new keyboard (View/Keyboards)  
 * Add -> UserControl  
