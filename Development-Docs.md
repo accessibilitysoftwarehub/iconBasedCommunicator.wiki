@@ -1,3 +1,14 @@
+##Resizing icons/images for project:
+ *  Open Adobe Photoshop
+ *  If Actions Window is not open, press Alt+F9 to do so
+ *  Click the Menu Icon on the Action Window and select Load Actions...
+ *  Navigate to project repository on your local computer and open iconBasedCommunicator->PhotoshopActions and load Icon.atn
+ *  Select File->Automate->Batch...
+ *  Under Source: Folder, click choose... and select the folder of images you wish to resize
+ *  Leave Include All Subfolders unchecked
+ *  Ensure Override Action "Save As" Commands is ticked
+ *  Click OK to start resizing
+
 ## Adding icons/images to project:
 (Have only tested with pngs)
  *  Right click image folder of choice (SVG Source Files)  
