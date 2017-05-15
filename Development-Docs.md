@@ -1,4 +1,4 @@
-##Resizing icons/images for project:
+## Resizing icons/images for project:
  *  Open Adobe Photoshop
  *  If Actions Window is not open, press Alt+F9 to do so
  *  Click the Menu Icon on the Action Window and select Load Actions...
