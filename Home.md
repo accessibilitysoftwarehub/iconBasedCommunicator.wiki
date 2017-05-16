@@ -1,6 +1,7 @@
 # Welcome to the Icon Based Communicator wiki!
 
 ### Contents
+* [Development Docs](https://github.com/accessibilitysoftwarehub/iconBasedCommunicator/wiki/Development-Docs)
 * [How it Works](https://github.com/accessibilitysoftwarehub/iconBasedCommunicator/wiki/How-it-Works)
 * [Project Notes](https://github.com/accessibilitysoftwarehub/iconBasedCommunicator/wiki/Project-Notes)
 * [Tasks](https://github.com/accessibilitysoftwarehub/iconBasedCommunicator/wiki/Tasks)
