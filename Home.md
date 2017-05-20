@@ -5,7 +5,7 @@
 * [How it Works](https://github.com/accessibilitysoftwarehub/iconBasedCommunicator/wiki/How-it-Works)
 * [Project Notes](https://github.com/accessibilitysoftwarehub/iconBasedCommunicator/wiki/Project-Notes)
 * [User Manual](https://github.com/accessibilitysoftwarehub/iconBasedCommunicator/wiki/OptiKey-User-Manual)
-* 
+* [Supported Hardware](https://github.com/accessibilitysoftwarehub/iconBasedCommunicator/wiki/Supported-Hardware)
 * [Tasks](https://github.com/accessibilitysoftwarehub/iconBasedCommunicator/wiki/Tasks)
 * [Notes Emerson](https://github.com/accessibilitysoftwarehub/iconBasedCommunicator/wiki/Notes-Emerson)
 * [Notes Nick](https://github.com/accessibilitysoftwarehub/iconBasedCommunicator/wiki/Notes-Nick)
