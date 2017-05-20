@@ -5,7 +5,7 @@
 * [TheEyeTribe](https://theeyetribe.com/order/)
 * [ITU GazeTracker](http://nuigroup.com/forums/viewthread/5022/)
 
-# Higher Cost Options* 
+# Higher Cost Options 
 * [myGaze](http://www.mygaze.com/products/mygaze-eye-tracker/)
 * [Alienware 17](http://www.tobii.com/group/news-media/press-releases/2016/9/alienware-creates-worlds-first-intelligent-notebook-with-tobii-eye-tracking/)
 * [Tobii PCEyeMini](https://www.tobiidynavox.co.uk/devices/Eye-Gaze-Devices/PCEye-Mini-with-Windows-Control/)
