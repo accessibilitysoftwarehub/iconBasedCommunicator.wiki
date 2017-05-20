@@ -7,10 +7,10 @@ Installation
 
 Activating the Icon Keyboard
 By default the keyboard will be set to the English keyboard. In order to change to the icon based keyboard:
-•	Navigate via Mouse or Eyetracker the menu icon. ( The menu Icon will look like three horizontal lines and be in the top left hand corner)
-•	From the menu screen, navigate to the Language Button, near the left side of the keyboard
-•	From the language menu, navigate to the Icon Based Keyboard setting which should be near the bottom right.
-•	Return to the main menu using the back buttons and you will see the keyboard has changed to the Icon keyboard.
+* Navigate via Mouse or Eyetracker the menu icon. ( The menu Icon will look like three horizontal lines and be in the top left hand corner)
+* From the menu screen, navigate to the Language Button, near the left side of the keyboard
+* From the language menu, navigate to the Icon Based Keyboard setting which should be near the bottom right.
+* Return to the main menu using the back buttons and you will see the keyboard has changed to the Icon keyboard.
 
 The Menu
 
