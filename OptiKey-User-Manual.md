@@ -25,7 +25,7 @@ The Menu Button is located near the top-right corner on most keyboard layouts. F
 Using the Keyboard
 There are two ways of using the keyboard, the intended controller is an eye tracker but the keyboard can also be interacted with via mouse. Using either you only need to hover over the button on the on-screen keyboard. You will see a red circle start to fill around the button, this shows the key that you are selecting. You only need to hold the mouse, or your gaze on the desired button until the circle is complete. After you have used the button, a phrase matching the icon will appear at the top of the keyboard. You can delete anything from this bar using the backspace arrow on the right hand side.
 
-![](Images/icon keyboard)
+![](Images/icon keyboard.png)
 
 Icons
 The intention of the icons is to allow a user to communicate basic concepts though the use of an icon representing an object, emotion or felling when the user may be unable to type it normally on a keyboard. The icons are separated into categories such as Sport, Emotion, Weather and many others. Activating any of these icons will lead you to another keyboard with a group of icons that are related to that subject. Activating those icons will place text in the text box at the top of the keyboard showing what that icon is for.
@@ -34,23 +34,23 @@ The intention of the icons is to allow a user to communicate basic concepts thou
 
 The Text Box
 
-![](Images/TextExample)
+![](Images/TextExample.png)
 
 Auto Complete
 Upon entering letters into the keyboard, the keyboard will attempt to guess which word you are trying to type and will list suggestions at the top of the keyboard. You can pick one of these words simply by selecting it, in which case it will replace the letters you were typing with the word. You can also scroll through additional words by activating the arrow buttons next to the text box.
 
 Speak
 
-![](Images/SpeakerHighlight)
+![](Images/SpeakerHighlight.png)
 
 Activating the speaker icon in the top left corner will cause the program to narrate the text that is displayed in textbox at the top of the keyboard.
 
-![](Images/BackButtonHighlight)
+![](Images/BackButtonHighlight.png)
 
 Delete
 
 If you ever would like to erase a word or anything from the text bar there is an erase button located on the main keyboard screen.
 There is also a button on the left side of the textbar if you ever want to clear the whole textbar of text.
 
-![](Images/clearHighlight)
+![](Images/clearHighlight.png)
 
