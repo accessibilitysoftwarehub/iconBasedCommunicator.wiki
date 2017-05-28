@@ -27,7 +27,7 @@ There are two ways of using the keyboard, the intended controller is an eye trac
 
 ![View of the overall icon keyboard](Images/iconKeyboard.PNG) 
 
-icons is to allow a user to communicate basic concepts though the use of an icon representing an object, emotion or felling when the user may be unable to type it normally on a keyboard. The icons are separated into categories such as Sport, Emotion, Weather and many others. Activating any of these icons will lead you to another keyboard with a group of icons that are related to that subject. Activating those icons will place text in the text box at the top of the keyboard showing what that icon is for.
+The icons are to allow a user to communicate basic concepts though the use of an icon representing an object, emotion or felling when the user may be unable to type it normally on a keyboard. The icons are separated into categories such as Sport, Emotion, Weather and many others. Activating any of these icons will lead you to another keyboard with a group of icons that are related to that subject. Activating those icons will place text in the text box at the top of the keyboard showing what that icon is for.
 
 ![Image of the animal keyboard](Images/animalKeyboard.PNG)
 
