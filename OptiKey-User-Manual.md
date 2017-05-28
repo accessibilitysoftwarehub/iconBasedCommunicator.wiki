@@ -52,5 +52,5 @@ Delete
 If you ever would like to erase a word or anything from the text bar there is an erase button located on the main keyboard screen.
 There is also a button on the left side of the textbar if you ever want to clear the whole textbar of text.
 
-
+![](Images/clearHighlight)
 
