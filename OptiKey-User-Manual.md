@@ -13,6 +13,7 @@ By default the keyboard will be set to the English keyboard. In order to change 
 * Return to the main menu using the back buttons and you will see the keyboard has changed to the Icon keyboard.
 
 The Menu
+
 ![The Menu Button](Images/MenuHighlight.png)
 
 The Menu Button is located near the top-right corner on most keyboard layouts. From the Menu Screen you will be able to change settings such as:
