@@ -31,6 +31,11 @@ The icons are to allow a user to communicate basic concepts though the use of an
 
 ![Image of the animal keyboard](Images/animalKeyboard.PNG)
 
+Fast Access Icons
+The Left side of the keyboard is reserved for eight keys specifically for simple communications, such as yes, no, thank you and goodbye.
+
+
+
 Auto Complete
 Upon entering letters into the keyboard, the keyboard will attempt to guess which word you are trying to type and will list suggestions at the top of the keyboard. You can pick one of these words simply by selecting it, in which case it will replace the letters you were typing with the word. You can also scroll through additional words by activating the arrow buttons next to the text box.
 
