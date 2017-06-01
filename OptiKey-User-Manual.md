@@ -17,7 +17,7 @@ Method One:
 Method Two:
 * In the Top-Right corner there is an icon that will automatically change the keyboard to the Icon Keyboard 
 
-![Icon Button Highlight](Images/IconButtonHighLight.PNG)
+![Icon Button Highlight](Images/IconButtonHighLight.png)
 
 The Menu
 
