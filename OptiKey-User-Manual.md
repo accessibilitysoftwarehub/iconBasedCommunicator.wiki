@@ -64,7 +64,7 @@ There is also a button on the left side of the text bar if you ever want to clea
 
 Adjusting the Window
 
-![Maximize and Minimize Highlights](Images/maxMinHighlight)
+![Maximize and Minimize Highlights](Images/maxMinHighlight.png)
 
 By Default the window is maximized, it is possible to dock the window using the icons in the top right of the keyboard.
 
