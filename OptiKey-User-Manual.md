@@ -22,7 +22,7 @@ Method Two:
 
 The Menu
 
-![The Menu Button](Images/MenuHighlight.png)
+![The Menu Button](Images/menuHighlight.png)
 
 The Menu Button is located near the top-right corner on most keyboard layouts. From the Menu Screen you will be able to change settings such as:
 * Keyboard Size
@@ -42,18 +42,18 @@ The icons are to allow a user to communicate basic concepts though the use of an
 Fast Access Icons
 The Left side of the keyboard is reserved for eight keys specifically for simple communications, such as yes, no, thank you and goodbye.
 
-![Fast Access Icon Highlight](Images/QuickSlotHighlight.PNG)
+![Fast Access Icon Highlight](Images/quickSlotHighlight.PNG)
 
 Auto Complete
 Upon entering letters into the keyboard, the keyboard will attempt to guess which word you are trying to type and will list suggestions at the top of the keyboard. You can pick one of these words simply by selecting it, in which case it will replace the letters you were typing with the word. You can also scroll through additional words by activating the arrow buttons next to the text box.
 
 Speak
 
-![](Images/SpeakerHighlight.png)
+![](Images/speakerHighlight.png)
 
 Activating the speaker icon in the top left corner will cause the program to narrate the text that is displayed in textbox at the top of the keyboard.
 
-![](Images/BackButtonHighlight.png)
+![](Images/backButtonHighlight.png)
 
 Delete
 
