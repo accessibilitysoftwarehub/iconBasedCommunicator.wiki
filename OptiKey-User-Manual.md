@@ -64,6 +64,8 @@ There is also a button on the left side of the text bar if you ever want to clea
 
 Adjusting the Window
 
+![Maximize and Minimize Highlights](Images/maxMinHighlight)
+
 By Default the window is maximized, it is possible to dock the window using the icons in the top right of the keyboard.
 
 The size of the window can be adjusted if the keyboard is docked. This can be done from the menu screen.
