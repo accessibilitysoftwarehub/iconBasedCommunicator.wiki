@@ -22,7 +22,7 @@ Method Two:
 
 The Menu
 
-![The Menu Button](Images/menuHighlight.png)
+![The Menu Button](Images/menuHighLight.png)
 
 The Menu Button is located near the top-right corner on most keyboard layouts. From the Menu Screen you will be able to change settings such as:
 * Keyboard Size
