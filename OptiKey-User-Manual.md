@@ -22,7 +22,7 @@ Method Two:
 
 The Menu
 
-![The Menu Button](Images/menuHighlight.png)
+![The Menu Button](Images/menuHighlight.PNG)
 
 The Menu Button is located near the top-right corner on most keyboard layouts. From the Menu Screen you will be able to change settings such as:
 * Keyboard Size
@@ -49,22 +49,22 @@ Upon entering letters into the keyboard, the keyboard will attempt to guess whic
 
 Speak
 
-![Speaker Button Highlight](Images/speakerHighlight.png)
+![Speaker Button Highlight](Images/speakerHighlight.PNG)
 
 Activating the speaker icon in the top left corner will cause the program to narrate the text that is displayed in textbox at the top of the keyboard.
 
-![Back Button Highlight](Images/backButtonHighlight.png)
+![Back Button Highlight](Images/backButtonHighlight.PNG)
 
 Delete
 
 If you ever would like to erase a word or anything from the text bar there is an erase button located on the main keyboard screen.
 There is also a button on the left side of the text bar if you ever want to clear the whole text bar of text.
 
-![Clear Button Highlight](Images/clearHighlight.png)
+![Clear Button Highlight](Images/clearHighlight.PNG)
 
 Adjusting the Window
 
-![Maximize and Minimize Highlights](Images/maxMinHighlight.png)
+![Maximize and Minimize Highlights](Images/maxMinHighlight.PNG)
 
 By Default the window is maximized, it is possible to dock the window using the icons in the top right of the keyboard.
 
