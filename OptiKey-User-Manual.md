@@ -58,7 +58,7 @@ Activating the speaker icon in the top left corner will cause the program to nar
 Delete
 
 If you ever would like to erase a word or anything from the text bar there is an erase button located on the main keyboard screen.
-There is also a button on the left side of the textbar if you ever want to clear the whole textbar of text.
+There is also a button on the left side of the text bar if you ever want to clear the whole text bar of text.
 
 ![Clear Button Highlight](Images/clearHighlight.png)
 
