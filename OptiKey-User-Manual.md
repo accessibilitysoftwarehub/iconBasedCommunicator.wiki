@@ -8,6 +8,7 @@ Installation
 By default the Icon Keyboard should be active on launch but if it is not there are two methods to activate it.
  
 Activating the Icon Keyboard
+
 Method One:
 * Navigate via Mouse or Eyetracker the menu icon. ( The menu Icon will look like three horizontal lines and be in the top left hand corner)
 * From the menu screen, navigate to the Language Button, near the left side of the keyboard
