@@ -49,16 +49,22 @@ Upon entering letters into the keyboard, the keyboard will attempt to guess whic
 
 Speak
 
-![](Images/speakerHighlight.png)
+![Speaker Button Highlight](Images/speakerHighlight.png)
 
 Activating the speaker icon in the top left corner will cause the program to narrate the text that is displayed in textbox at the top of the keyboard.
 
-![](Images/backButtonHighlight.png)
+![Back Button Highlight](Images/backButtonHighlight.png)
 
 Delete
 
 If you ever would like to erase a word or anything from the text bar there is an erase button located on the main keyboard screen.
 There is also a button on the left side of the textbar if you ever want to clear the whole textbar of text.
 
-![](Images/clearHighlight.png)
+![Clear Button Highlight](Images/clearHighlight.png)
+
+Adjusting the Window
+
+By Default the window is maximized, it is possible to dock the window using the icons in the top right of the keyboard.
+
+The size of the window can be adjusted if the keyboard is docked. This can be done from the menu screen.
 
