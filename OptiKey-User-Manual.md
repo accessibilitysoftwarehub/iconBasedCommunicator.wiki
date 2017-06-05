@@ -40,7 +40,7 @@ The icons are to allow a user to communicate basic concepts though the use of an
 ![Image of the animal keyboard](Images/animalKeyboard.PNG)
 
 Fast Access Icons
-The Left side of the keyboard is reserved for eight keys specifically for simple communications, such as yes, no, thank you and goodbye.
+The Left side of the keyboard is reserved for eight keys specifically for simple communications, such as yes, no, thank you, goodbye etc.
 
 ![Fast Access Icon Highlight](Images/QuickSlotHighlight.PNG)
 
