@@ -190,7 +190,8 @@
 
 ***
 
-## Adding a Language: (Icons example)
+## Adding a Language
+## (Icons example)
 
 ***
 
