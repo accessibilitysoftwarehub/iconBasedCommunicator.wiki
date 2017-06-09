@@ -44,8 +44,7 @@
 
 ````<controls:KeyboardView x:Class="OptiKey.UI.Views.Keyboards.Common.KeyboardTemplate" ````
        -> alter .KeyboardTemplate to   whatever you named your new xaml file  
-* Save then exit blend  
-* In Visual Studio open /UI/Controls/KeyboardHost  ---UnClear, Why?---  
+* Save then exit blend   
 * In Enums/FunctionKeys.cs add "[keyboardname]Keyboard" to list  
 * In Enums/Keyboards.cs add "[keyboardname]Keyboard" to list  
 * In Models/KeyValues add: 
@@ -150,14 +149,126 @@ There...easy....
  
                 </Style>
 
-## Emerson Notes
-//Spent some time atempting to have keyboard showing animated gifs - even more difficult than adding images
-            -Images use BitmapImage however there is not datatype for Gif. You would need to make use of the             
-             GifBitmapEncoder/Decoder class. This would be very time consuming. If David would like this looked into
-             I can do that however it would take some time.
+## Adding a Language: (Icons example)
+* Added a folder in the project heirachy - UI/Views/Keyboards/[Iconic]
+* Created a new alpha keyboard in the Iconic folder (alpha.xaml - copied alpha from English folder and adjusted)
+* Adjusted top line of alpha.xaml 
++ From controls:KeyboardView x:Class="OptiKey.UI.Views.Keyboards.English.Alpha" 
++ To controls:KeyboardView x:Class="OptiKey.UI.Views.Keyboards.Iconic.Alpha"
 
-//Have found a good cource of icons
-            -Flaticon.com
-            -Created account
+```
+<controls:KeyboardView x:Class="OptiKey.UI.Views.Keyboards.Iconic.Alpha"
+                       xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                       xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+                       xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+                       xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+                       xmlns:controls="clr-namespace:OptiKey.UI.Controls"
+                       xmlns:models="clr-namespace:OptiKey.Models"
+                       xmlns:resx="clr-namespace:OptiKey.Properties"
+                       mc:Ignorable="d" 
+                       d:DesignHeight="300" d:DesignWidth="300">
 
-//Need to create initial keyboard for icons to populate and revert english alpha keyboard back to normal (will need to add icon folder structure
+```
+* Created a new Output with scratchpad specifically for the iconic keyboard at UI/Controls/ 
+* Modified the existing output.xaml file by copying and altering
+```
+/// <summary>
+    /// IconOutput
+    /// </summary>
+    public partial class IconOutput : System.Windows.Controls.UserControl, System.Windows.Markup.IComponentConnector {
+```
+* Adjusted the layout of the IconOutput.xaml
+![](https://github.com/watset1/OP-Project-Portfolio/blob/master/Images/iconoutput.PNG)
+* Added the new icon output to the iconic aplha.xaml
+```
+ <!-- will need to revert row span back to 2 when reverting whole keyboard-->
+        <controls:IconOutput Grid.Row="1" Grid.Column="1"
+                         Grid.RowSpan="1" Grid.ColumnSpan="24" 
+                         ScratchpadWidthInKeys="7"
+                         NumberOfSuggestionsDisplayed="{Binding Path=DataContext.SuggestionService.SuggestionsPerPage, RelativeSource={RelativeSource AncestorType=controls:KeyboardHost}, Mode=TwoWay}" />
+        <!--N.B. This MUST be TwoWay to detect changes to the DataContext used in the binding path-->
+```
+* Added IconsIconic to FunctionKeys.cs enum (Enums/FunctionKeys)
+* Added IconsIconic to Languages.cs enum and EnumExtensions and in the Languages.cs file (Enums/Languages.cs)
+```
+public static partial class EnumExtensions
+    {
+        public static string ToDescription(this Languages languages)
+        {
+            switch (languages)
+            {
+                case Languages.DutchBelgium: return Resources.DUTCH_BELGIUM;
+                case Languages.DutchNetherlands: return Resources.DUTCH_NETHERLANDS;
+                case Languages.EnglishCanada: return Resources.ENGLISH_CANADA;
+                case Languages.EnglishUK: return Resources.ENGLISH_UK;
+                case Languages.EnglishUS: return Resources.ENGLISH_US;
+                case Languages.FrenchFrance: return Resources.FRENCH_FRANCE;
+                case Languages.GermanGermany: return Resources.GERMAN_GERMANY;
+                case Languages.IconsIconic: return Resources.ICONS_ICONIC;
+                case Languages.RussianRussia: return Resources.RUSSIAN_RUSSIA;
+                case Languages.SpanishSpain: return Resources.SPANISH_SPAIN;
+            }
+
+            return languages.ToString();
+        }
+```
+```
+public static CultureInfo ToCultureInfo(this Languages languages)
+        {
+            switch (languages)
+            {
+                case Languages.DutchBelgium: return CultureInfo.GetCultureInfo("nl-BE");
+                case Languages.DutchNetherlands: return CultureInfo.GetCultureInfo("nl-NL");			
+                case Languages.EnglishUS: return CultureInfo.GetCultureInfo("en-US");
+                case Languages.EnglishUK: return CultureInfo.GetCultureInfo("en-GB");
+                case Languages.EnglishCanada: return CultureInfo.GetCultureInfo("en-CA");
+                case Languages.FrenchFrance: return CultureInfo.GetCultureInfo("fr-FR");
+                case Languages.GermanGermany: return CultureInfo.GetCultureInfo("de-DE");
+                case Languages.IconsIconic: return CultureInfo.GetCultureInfo("en-US");
+                case Languages.RussianRussia: return CultureInfo.GetCultureInfo("ru-RU");
+                case Languages.SpanishSpain: return CultureInfo.GetCultureInfo("es-ES");
+            }
+
+            return CultureInfo.GetCultureInfo("en-GB");
+        }
+```
+* Added property to the KeyValues.cs to link the Key with the FunctionKey
+```
+public static readonly KeyValue IconsIconicKey = new KeyValue(FunctionKeys.IconsIconic);
+```
+* Also added the Language tot the KeyValue construstor in the same code file (KeyValue.cs)
+```
+static KeyValues()
+        {
+            var defaultList = "abcdefghijklmnopqrstuvwxyz"
+                .ToCharArray()
+                .Select(c => new KeyValue(c.ToString(CultureInfo.InvariantCulture)))
+                .ToList();
+
+            multiKeySelectionKeys = new Dictionary<Languages, List<KeyValue>>
+            {
+                { Languages.DutchBelgium, defaultList },
+                { Languages.DutchNetherlands, defaultList },
+                { Languages.EnglishCanada, defaultList },
+                { Languages.EnglishUK, defaultList },
+                { Languages.EnglishUS, defaultList },
+                { Languages.IconsIconic, defaultList },
+                { Languages.SpanishSpain, defaultList },
+                { Languages.FrenchFrance, defaultList }, //Could be customised to include àçéèù
+                { Languages.GermanGermany, defaultList }, //Could be customised to include äöüß
+				{ Languages.RussianRussia, "абвгдеёжзийклмнопрстуфхцчшщъыьэюя"
+                                                .ToCharArray()
+                                                .Select(c => new KeyValue (c.ToString(CultureInfo.InvariantCulture) ))
+                                                .ToList() }
+            };
+        }
+```
+* Added following code to Language.xaml in UI/Views/Keyboards/Common/Language.xaml
+```
+<controls:Key Grid.Row="3" Grid.Column="0"
+                                          Text="{x:Static resx:Resources.ICONS_ICONIC}"
+                                          SharedSizeGroup="KeyWithText"
+                                          Value="{x:Static models:KeyValues.IconsIconicKey}"/>
+```
+* Added a string resource to the project by going to Project -> [Projectname] Properties -> Resources Tab -> Add Resources. Added ICONS_ICONIC as Icons (Cognitive and Motor Impairment). This string will now show up on the languages view when run.
+![](https://github.com/watset1/OP-Project-Portfolio/blob/master/Images/languagescreen.PNG)
